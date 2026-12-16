@@ -1,6 +1,6 @@
 # three-batch-manager
 
-[![CircleCI](https://circleci.com/gh/MozillaReality/three-render-manager.svg?style=svg)](https://circleci.com/gh/MozillaReality/three-render-manager)
+[![CircleCI](https://circleci.com/gh/Hubs-Foundation/three-render-manager.svg?style=svg)](https://circleci.com/gh/Hubs-Foundation/three-render-manager)
 
 High level batching / instancing API for ThreeJS
 
